@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-000646-C49D-DeterministicPolynomialTimeIntegerFactorization",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "7b31089508a86688d3cf6f8f1bb8f2f91617559219c1b3e3617c8bb648a0d07d",
+      "source": {
+        "revision": "2ba31ec8e92d556512016a018be982c3c3348ee3",
+        "path": "README.md",
+        "sha256": "678a0df0d583c258282b8ac386de70d45319eb678391413b744eb3340cb6ea5c",
+        "authors": [
+          "Peter W. Shor"
+        ],
+        "locator": "Shor, FOCS 1994, Section 1, author-copy printed page 2, right column, paragraph beginning “Discrete logarithms and integer factoring”. Harvey, arXiv version 1, Section 1, page 1, gives the binary input and deterministic time convention.",
+        "prior_credit": "整数分解是早于 Shor 论文的经典问题。Shor 在 1994 年记载了它的经典复杂性，并给出了多项式时间量子算法。Harvey 明确了确定性的二进制计步模型。Formal Conjectures 作者组登记了相应的 Lean 开放声明。Integer factorization predates Shor’s paper. In 1994 Shor recorded its classical complexity status and gave a polynomial-time quantum algorithm. Harvey specified the deterministic binary-input model. The Formal Conjectures authors supplied the corresponding open Lean statement."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is there a deterministic classical Turing machine and a fixed polynomial $P$ such that, on every positive integer $n$ given in binary, the machine halts within $P(\\ell)$ steps and outputs the full prime factorization of $n$? Here $\\ell$ is the length of the binary input.",
+          "title": "Can integer factorization be done in deterministic polynomial time?",
+          "value": "A resolution would settle whether the full prime factorization of every positive integer can be computed within a uniform deterministic polynomial bound on binary input length."
+        },
+        "zh": {
+          "statement": "是否存在一台确定性的经典图灵机和一个固定多项式 $P$，使得对每个以二进制给出的正整数 $n$，该机器都在 $P(\\ell)$ 步以内停机，并输出 $n$ 的完整素因子分解？其中 $\\ell$ 为二进制输入的位数。",
+          "title": "整数分解能否在确定性多项式时间内完成？",
+          "value": "解决本题将确定是否存在统一的确定性算法，能在以输入二进制位数为变量的多项式时间内，求出每个正整数的完整素因子分解。"
+        }
+      }
+    }
+  }
 }
